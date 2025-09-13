@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Fantasy Theme - No Cap Colorful Vibes */
+    --background: 260 20% 95%;          /* Soft lavender instead of white */
+    --foreground: 260 25% 12%;
+
+    --card: 280 15% 92%;                /* Light purple card background */
+    --card-foreground: 260 25% 12%;
+
+    --popover: 285 20% 90%;
+    --popover-foreground: 260 25% 12%;
+
+    /* Vibrant Fantasy Palette - It's Giving Main Character Energy */
+    --primary: 280 100% 65%;        /* Magical Purple - This hits different */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 285 80% 75%;    /* Light Purple glow */
+    
+    --secondary: 195 100% 60%;      /* Ocean Blue - Absolutely fire */
+    --secondary-foreground: 0 0% 100%;
+    
+    --tertiary: 340 100% 65%;       /* Hot Pink - Pure slay energy */
+    --tertiary-foreground: 0 0% 100%;
+    
+    --quaternary: 25 100% 60%;      /* Orange - Lowkey obsessed */
+    --quaternary-foreground: 0 0% 100%;
+
+    --muted: 260 15% 88%;           /* Soft purple muted */
+    --muted-foreground: 260 15% 45%;
+
+    --accent: 160 100% 50%;         /* Emerald - It's bussin */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Fantasy UI Elements */
+    --border: 260 20% 80%;          /* Colorful borders */
+    --input: 260 15% 88%;           /* Soft purple inputs */
+    --ring: 280 100% 65%;
+    
+    /* Test System Fantasy Colors */
+    --test-success: 160 100% 50%;   /* Emerald Success */
+    --test-warning: 45 100% 55%;    /* Golden Warning */
+    --test-info: 195 100% 60%;      /* Ocean Info */
+    --timer-bg: 280 80% 25%;        /* Deep Purple */
+    --evaluation-bg: 275 25% 92%;   /* Light purple evaluation */
+    
+    /* Speaking Test Colors */
+    --speaking: 195 100% 60%;       /* Ocean Blue */
+    --speaking-glow: 200 80% 70%;
+    --speaking-bg: 195 25% 90%;     /* Light blue background */
+    
+    /* Writing Test Colors */
+    --writing: 340 100% 65%;        /* Hot Pink */
+    --writing-glow: 345 80% 75%;
+    --writing-bg: 340 25% 90%;      /* Light pink background */
+    
+    /* Magical Gradients - These are straight fire */
+    --gradient-primary: linear-gradient(135deg, hsl(280 100% 65%), hsl(195 100% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(340 100% 65%), hsl(25 100% 60%));
+    --gradient-tertiary: linear-gradient(135deg, hsl(160 100% 50%), hsl(280 100% 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(260 20% 95%), hsl(275 25% 92%));
+    --gradient-rainbow: linear-gradient(90deg, hsl(280 100% 65%), hsl(195 100% 60%), hsl(160 100% 50%), hsl(340 100% 65%));
+    --gradient-speaking: linear-gradient(135deg, hsl(195 100% 60%), hsl(195 80% 70%));
+    --gradient-writing: linear-gradient(135deg, hsl(340 100% 65%), hsl(340 80% 75%));
+    --gradient-glow: radial-gradient(circle at center, hsl(280 100% 65% / 0.3), transparent 70%);
+    
+    /* Magical Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(280 100% 65% / 0.2);
+    --shadow-elevation: 0 8px 30px -6px hsl(280 100% 65% / 0.3);
+    --shadow-glow: 0 0 40px hsl(280 100% 65% / 0.4);
+    --shadow-speaking: 0 4px 20px -4px hsl(195 100% 60% / 0.3);
+    --shadow-writing: 0 4px 20px -4px hsl(340 100% 65% / 0.3);
+    
+    /* Magical Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Fantasy Theme - Even More Colorful */
+    --background: 260 40% 10%;          /* Rich dark purple */
+    --foreground: 260 15% 95%;
+
+    --card: 260 35% 15%;                /* Darker colorful cards */
+    --card-foreground: 260 15% 95%;
+
+    --popover: 260 35% 15%;
+    --popover-foreground: 260 15% 95%;
+
+    --primary: 280 100% 75%;            /* Bright Magical Purple */
+    --primary-foreground: 260 30% 8%;
+    --primary-glow: 285 80% 85%;
+
+    --secondary: 195 100% 70%;          /* Bright Ocean Blue */
+    --secondary-foreground: 260 30% 8%;
+    
+    --tertiary: 340 100% 75%;           /* Bright Hot Pink */
+    --tertiary-foreground: 260 30% 8%;
+    
+    --quaternary: 25 100% 70%;          /* Bright Orange */
+    --quaternary-foreground: 260 30% 8%;
+
+    --muted: 260 25% 20%;               /* More colorful muted */
+    --muted-foreground: 260 15% 70%;
+
+    --accent: 160 100% 60%;             /* Bright Emerald */
+    --accent-foreground: 260 30% 8%;
+
+    --destructive: 0 80% 65%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 260 25% 25%;              /* Colorful borders */
+    --input: 260 30% 18%;               /* Rich input backgrounds */
+    --ring: 280 100% 75%;
+    
+    /* Dark Mode Gradients - More Vibrant */
+    --gradient-primary: linear-gradient(135deg, hsl(280 100% 75%), hsl(195 100% 70%));
+    --gradient-secondary: linear-gradient(135deg, hsl(340 100% 75%), hsl(25 100% 70%));
+    --gradient-tertiary: linear-gradient(135deg, hsl(160 100% 60%), hsl(280 100% 75%));
+    --gradient-subtle: linear-gradient(180deg, hsl(260 40% 10%), hsl(260 35% 15%));
+    --gradient-speaking: linear-gradient(135deg, hsl(195 100% 70%), hsl(195 80% 80%));
+    --gradient-writing: linear-gradient(135deg, hsl(340 100% 75%), hsl(340 80% 85%));
+    
+    --sidebar-background: 260 35% 12%;
+    --sidebar-foreground: 260 15% 95%;
+    --sidebar-primary: 280 100% 75%;
+    --sidebar-primary-foreground: 260 30% 8%;
+    --sidebar-accent: 260 25% 20%;
+    --sidebar-accent-foreground: 260 15% 95%;
+    --sidebar-border: 260 25% 25%;
+    --sidebar-ring: 280 100% 75%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
